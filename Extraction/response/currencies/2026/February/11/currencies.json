@@ -1,0 +1,248 @@
+{
+    "data": {
+        "AED": {
+            "symbol": "AED",
+            "name": "United Arab Emirates Dirham",
+            "symbol_native": "\u062f.\u0625",
+            "decimal_digits": 2,
+            "rounding": 0,
+            "code": "AED",
+            "name_plural": "UAE dirhams",
+            "type": "fiat",
+            "countries": [
+                "AE"
+            ]
+        },
+        "AFN": {
+            "symbol": "Af",
+            "name": "Afghan Afghani",
+            "symbol_native": "\u060b",
+            "decimal_digits": 0,
+            "rounding": 0,
+            "code": "AFN",
+            "name_plural": "Afghan Afghanis",
+            "type": "fiat",
+            "countries": [
+                "AF"
+            ]
+        },
+        "AUD": {
+            "symbol": "AU$",
+            "name": "Australian Dollar",
+            "symbol_native": "$",
+            "decimal_digits": 2,
+            "rounding": 0,
+            "code": "AUD",
+            "name_plural": "Australian dollars",
+            "type": "fiat",
+            "countries": [
+                "AU",
+                "CC",
+                "CX",
+                "HM",
+                "KI",
+                "NF",
+                "NR",
+                "TV"
+            ]
+        },
+        "AZN": {
+            "symbol": "man.",
+            "name": "Azerbaijani Manat",
+            "symbol_native": "\u043c\u0430\u043d.",
+            "decimal_digits": 2,
+            "rounding": 0,
+            "code": "AZN",
+            "name_plural": "Azerbaijani manats",
+            "type": "fiat",
+            "countries": [
+                "AZ"
+            ]
+        },
+        "BDT": {
+            "symbol": "Tk",
+            "name": "Bangladeshi Taka",
+            "symbol_native": "\u09f3",
+            "decimal_digits": 2,
+            "rounding": 0,
+            "code": "BDT",
+            "name_plural": "Bangladeshi takas",
+            "type": "fiat",
+            "countries": [
+                "BD"
+            ]
+        },
+        "BHD": {
+            "symbol": "BD",
+            "name": "Bahraini Dinar",
+            "symbol_native": "\u062f.\u0628.\u200f",
+            "decimal_digits": 3,
+            "rounding": 0,
+            "code": "BHD",
+            "name_plural": "Bahraini dinars",
+            "type": "fiat",
+            "countries": [
+                "BH"
+            ]
+        },
+        "CAD": {
+            "symbol": "CA$",
+            "name": "Canadian Dollar",
+            "symbol_native": "$",
+            "decimal_digits": 2,
+            "rounding": 0,
+            "code": "CAD",
+            "name_plural": "Canadian dollars",
+            "type": "fiat",
+            "countries": [
+                "CA"
+            ]
+        },
+        "CNY": {
+            "symbol": "CN\u00a5",
+            "name": "Chinese Yuan",
+            "symbol_native": "CN\u00a5",
+            "decimal_digits": 2,
+            "rounding": 0,
+            "code": "CNY",
+            "name_plural": "Chinese yuan",
+            "type": "fiat",
+            "countries": [
+                "CN"
+            ]
+        },
+        "EUR": {
+            "symbol": "\u20ac",
+            "name": "Euro",
+            "symbol_native": "\u20ac",
+            "decimal_digits": 2,
+            "rounding": 0,
+            "code": "EUR",
+            "name_plural": "Euros",
+            "type": "fiat",
+            "countries": [
+                "AD",
+                "AT",
+                "AX",
+                "BE",
+                "BG",
+                "BL",
+                "CP",
+                "CY",
+                "DE",
+                "EA",
+                "EE",
+                "ES",
+                "EU",
+                "FI",
+                "FR",
+                "FX",
+                "GF",
+                "GP",
+                "GR",
+                "HR",
+                "IC",
+                "IE",
+                "IT",
+                "LT",
+                "LU",
+                "LV",
+                "MC",
+                "ME",
+                "MF",
+                "MQ",
+                "MT",
+                "NL",
+                "PM",
+                "PT",
+                "RE",
+                "SI",
+                "SK",
+                "SM",
+                "TF",
+                "VA",
+                "XK",
+                "YT"
+            ]
+        },
+        "GBP": {
+            "symbol": "\u00a3",
+            "name": "British Pound Sterling",
+            "symbol_native": "\u00a3",
+            "decimal_digits": 2,
+            "rounding": 0,
+            "code": "GBP",
+            "name_plural": "British pounds sterling",
+            "type": "fiat",
+            "countries": [
+                "GB",
+                "GG",
+                "GS",
+                "IM",
+                "JE",
+                "TA",
+                "UK"
+            ]
+        },
+        "INR": {
+            "symbol": "Rs",
+            "name": "Indian Rupee",
+            "symbol_native": "\u099f\u0995\u09be",
+            "decimal_digits": 2,
+            "rounding": 0,
+            "code": "INR",
+            "name_plural": "Indian rupees",
+            "type": "fiat",
+            "countries": [
+                "BT",
+                "IN"
+            ]
+        },
+        "SAR": {
+            "symbol": "SR",
+            "name": "Saudi Riyal",
+            "symbol_native": "\u0631.\u0633.\u200f",
+            "decimal_digits": 2,
+            "rounding": 0,
+            "code": "SAR",
+            "name_plural": "Saudi riyals",
+            "type": "fiat",
+            "countries": [
+                "SA"
+            ]
+        },
+        "USD": {
+            "symbol": "$",
+            "name": "US Dollar",
+            "symbol_native": "$",
+            "decimal_digits": 2,
+            "rounding": 0,
+            "code": "USD",
+            "name_plural": "US dollars",
+            "type": "fiat",
+            "countries": [
+                "AC",
+                "AS",
+                "BQ",
+                "DG",
+                "EC",
+                "FM",
+                "GU",
+                "HT",
+                "IO",
+                "MH",
+                "MP",
+                "PA",
+                "PR",
+                "PW",
+                "SV",
+                "TC",
+                "TL",
+                "UM",
+                "US",
+                "VG",
+                "VI"
+            ]
+        }
+    }
+}

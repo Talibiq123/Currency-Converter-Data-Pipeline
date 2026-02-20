@@ -1,0 +1,8 @@
+INFO -- 2026-02-11 19:41:58,963 -- Starting currencies extraction
+INFO -- 2026-02-11 19:42:01,224 -- API response status code: 200
+INFO -- 2026-02-11 19:42:01,227 -- Raw response saved at E:\Currency Converter Data Pipeline\Extraction\response\currencies\2026\February\11\currencies.json
+INFO -- 2026-02-11 19:42:02,243 -- Staging table ensured
+INFO -- 2026-02-11 19:42:02,314 -- Data inserted into staging table
+INFO -- 2026-02-11 19:42:02,341 -- Operational table ensured
+INFO -- 2026-02-11 19:42:02,477 -- Merge operation completed successfully
+INFO -- 2026-02-11 19:42:02,478 -- Currencies pipeline finished successfully

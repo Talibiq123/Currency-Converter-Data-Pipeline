@@ -1,0 +1,35 @@
+{
+    "meta": {
+        "last_updated_at": "2026-02-06T23:59:59Z"
+    },
+    "data": {
+        "AED": {
+            "code": "AED",
+            "value": 3.6734004634
+        },
+        "CAD": {
+            "code": "CAD",
+            "value": 1.3674302134
+        },
+        "EUR": {
+            "code": "EUR",
+            "value": 0.8464460919
+        },
+        "GBP": {
+            "code": "GBP",
+            "value": 0.7345700759
+        },
+        "INR": {
+            "code": "INR",
+            "value": 90.5789173488
+        },
+        "SAR": {
+            "code": "SAR",
+            "value": 3.7505007118
+        },
+        "USD": {
+            "code": "USD",
+            "value": 1
+        }
+    }
+}

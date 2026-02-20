@@ -1,0 +1,19 @@
+
+1 E
+2 L
+3 T
+
+
+path = response/endpoint/year/month/day/filename.json
+
+1- Fetching data from API to local
+
+2- insert data into database
+i- connect python to database (python connection)
+ii- table should be created into database
+    - make a file.sql make sure you add query for creating schema, staging and operation table if tables are not createted it will create
+    - table query put in file.sql, read and  run it with python database connection
+    - delete data from staging table before inserting data into staging
+    - insert data into staging table 
+    - write transforme query
+    - write merge query

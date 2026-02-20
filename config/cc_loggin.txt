@@ -1,0 +1,9 @@
+INFO -- 2026-02-11 19:03:34,760 -- Data from API: {'account_id': 542378451575902208, 'quotas': {'month': {'total': 300, 'used': 12, 'remaining': 288}, 'grace': {'total': 0, 'used': 0, 'remaining': 0}}}
+INFO -- 2026-02-11 19:03:34,771 -- Raw response saved at E:\Currency Converter Data Pipeline\Extraction\response\status\2026\February\11\status.json
+INFO -- 2026-02-11 19:03:35,291 -- Staging table checked/created successfully.
+INFO -- 2026-02-11 19:03:35,304 -- Operational table checked/created successfully.
+INFO -- 2026-02-11 19:03:35,329 -- Old staging data deleted.
+INFO -- 2026-02-11 19:03:35,358 -- Data inserted into staging table.
+INFO -- 2026-02-11 19:03:35,408 -- Merge completed successfully.
+INFO -- 2026-02-11 19:03:35,410 -- Transaction committed successfully.
+INFO -- 2026-02-11 19:03:35,411 -- Database connection closed.
